@@ -7,7 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-Commits on `main` after git tag **v0.1.0** (`e34fce4`). Schema YAML for the published join is unchanged; later commits are docs/CLI honesty. Consumers should pin **v0.1.0**, not `main`.
+Commits on `main` after git tag **v0.1.0** (`e34fce4`). The schema YAML that other repositories vendor is unchanged. Consumers should pin **v0.1.0**, not `main`.
+
+### Changed
+
+- CI installs LinkML **1.12.1** and linkml-runtime **1.12.1** (was 1.9.6 / 1.9.5), and mkdocs-material **9.8.2**. `actions/checkout` and `actions/setup-python` are v7. The validation suite passes on that set. The schema is still 0.1.0.
+- The core comment still says the model was derived from GHGA **2.2.0**. GHGA published **2.3.0** on 2026-11-09 (file properties, and cardinality 1 on `Submission.studies`). This repository has not adopted that release.
 
 ### Changed
 
