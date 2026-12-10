@@ -31,6 +31,7 @@ Every document under `docs/`, grouped as a tutorial, how-to guides, reference, a
 | Document | What it is |
 |----------|------------|
 | [protocol-references/README.md](protocol-references/README.md) | Upstream specifications this schema points at. |
+| [ghga-2.3.md](ghga-2.3.md) | What GHGA 2.3.0 changed, and which of those facts stayed out of 0.1.0. |
 | [crosswalk/ghga-ega-crosswalk.md](crosswalk/ghga-ega-crosswalk.md) | Field map from GHGA toward EGA. |
 | [crosswalk/h3africa-ega-crosswalk.md](crosswalk/h3africa-ega-crosswalk.md) | Field map from H3Africa toward EGA. |
 | [schema/referenced-ontologies.md](schema/referenced-ontologies.md) | Ontologies named by the schema. |

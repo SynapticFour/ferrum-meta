@@ -27,6 +27,7 @@ nav:
   - Source clones: sources.md
   - Referenced Ontologies: schema/referenced-ontologies.md
   - Protocol References: protocol-references/README.md
+  - GHGA 2.3.0: ghga-2.3.md
   - Crosswalks:
       - GHGA ↔ EGA: crosswalk/ghga-ega-crosswalk.md
       - H3Africa ↔ EGA: crosswalk/h3africa-ega-crosswalk.md

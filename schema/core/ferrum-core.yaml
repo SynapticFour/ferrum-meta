@@ -1,5 +1,6 @@
 # ferrum-core: minimum consensus genomic metadata model
 # Derived from GHGA v2.2.0, EGA/SRA, FAIR Genomes, H3Africa.
+# Compared with GHGA 2.3.0 on 2026-12-10. No slot moved. See docs/ghga-2.3.md.
 # COMMUNITY consent and PATHOGEN_GENOMICS are first-class fields.
 #
 # ferrum_meta_version: 0.1.0
