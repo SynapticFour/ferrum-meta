@@ -11,8 +11,9 @@ Commits on `main` after git tag **v0.1.0** (`e34fce4`). The schema YAML that oth
 
 ### Changed
 
+- Compared GHGA **2.3.0** (2026-11-09) with schema 0.1.0. The core still allows more than one study, does not take GHGA's open file attributes, and does not add the optional FASTQ `read_type`. The note is [docs/ghga-2.3.md](docs/ghga-2.3.md).
 - CI installs LinkML **1.12.1** and linkml-runtime **1.12.1** (was 1.9.6 / 1.9.5), and mkdocs-material **9.8.2**. `actions/checkout` and `actions/setup-python` are v7. The validation suite passes on that set. The schema is still 0.1.0.
-- The core comment still says the model was derived from GHGA **2.2.0**. GHGA published **2.3.0** on 2026-11-09 (file properties, and cardinality 1 on `Submission.studies`). This repository has not adopted that release.
+- The core comment still names GHGA **2.2.0** as the derivation. The 2.3.0 comparison is [docs/ghga-2.3.md](docs/ghga-2.3.md). Schema 0.1.0 did not take those slots.
 
 ### Changed
 
